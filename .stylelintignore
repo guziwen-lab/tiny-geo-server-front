@@ -1,0 +1,7 @@
+/node_modules/*
+/dist/*
+/html/*
+/public/*
+
+/src/styles/**/*.css
+/src/styles/**/*.css.map

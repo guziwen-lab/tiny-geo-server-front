@@ -1,0 +1,22 @@
+.list {
+  margin-top: 10px;
+
+  .table {
+    margin-top: 10px;
+
+    // 表头居中
+    :deep(.el-table__header th) {
+      text-align: center;
+    }
+
+    // 数据居中
+    :deep(.el-table__body td) {
+      text-align: center;
+    }
+
+    :deep(.el-table__header th),
+    :deep(.el-table__body td) {
+      height: 55px;
+    }
+  }
+}

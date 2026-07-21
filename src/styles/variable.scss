@@ -1,0 +1,24 @@
+$base-menu-width: 260px;
+$base-menu-width-min: 64px;
+$base-menu-logo-height: 50px;
+$base-menu-logo-title-font-size: 25px;
+
+$base-navbar-height: 64px;
+
+/* 全局变量（亮色默认） */
+:root {
+  --navbar-start: #f5f5f5;
+  --navbar-end: #ffffff;
+  --base-menu-background-color: #001529;
+  --base-menu-hover-bg-color: #243953;
+  --base-menu-active-color: #1890ff;
+}
+
+/* 当根元素有 dark 类或使用 data-theme="dark" 时覆盖变量 */
+html.dark {
+  --navbar-start: #141414;
+  --navbar-end: #232323;
+  --base-menu-background-color: #000000;
+  --base-menu-hover-bg-color: #1d1e1f;
+  --base-menu-active-color: #196cdf;
+}

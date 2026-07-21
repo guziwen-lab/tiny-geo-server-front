@@ -1,0 +1,27 @@
+.form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+
+  :deep(.el-form-item) {
+    margin-bottom: 0;
+    margin-right: 0;
+  }
+
+  .form-left {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+
+    .grow-input {
+      flex: 1;
+    }
+  }
+
+  .form-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+}
