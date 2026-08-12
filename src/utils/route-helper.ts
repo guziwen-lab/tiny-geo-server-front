@@ -183,13 +183,6 @@ export async function refreshDynamicRoutes(
     // 转换并注册（buildRoute 应返回 RouteRecordRaw[] 并对 component 做处理）
     routes.forEach((r) => router.addRoute(r))
 
-    // 如果当前在某个被删除的路由上，跳到首页（或 404）
-    const currentMatched = router.currentRoute.value.matched
-    if (!currentMatched || currentMatched.length === 0) {
-      // 当前路由已无法匹配：跳转首页（也可跳 404）
-      router.replace({ path: '/home' }).catch(() => {})
-    }
-
     return true
   } catch (err) {
     console.error('刷新动态路由失败', err)
